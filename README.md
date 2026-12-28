@@ -38,4 +38,4 @@ Open source on GitHub:
 
 - Portfolio: [mohitsaud.com.np](https://mohitsaud.com.np)
 - LinkedIn: [linkedin.com/in/mohitsaud](https://linkedin.com/in/mohitsaud)
-- Email: saudmohit@gmail.com
+- Email: [saudmohit@gmail.com](mailto:saudmohit@gmail.com)
