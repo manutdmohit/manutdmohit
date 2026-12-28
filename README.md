@@ -21,7 +21,7 @@ I'm open to **remote Next.js or MERN stack roles**.
 | [TopUp Ghar](https://topupghar.com) | Fintech web app with admin panel and real-time transaction alerts | Next.js, Node.js, MongoDB |
 | [Proficient Legal](https://proficientlegal.com.au) | Website for an Australian law firm | Next.js, TypeScript |
 | [Secure Pal](https://securepal.com.au) | Website for an Australian IT services company | Next.js, Tailwind CSS |
-| [Bhagirathi Abroad Study](https://bhagirathiabroadstudy.com.np) | Website for a study-abroad consultancy in Nepal | |
+| [Bhagirathi Abroad Study](https://bhagirathiabroadstudy.com.np) | Website for a study-abroad consultancy in Nepal | HTML, CSS, JavaScript |
 
 Open source on GitHub:
 
